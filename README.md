@@ -18,7 +18,7 @@ An installer script that makes the top menu bar on GleamOS (Cutefish desktop) au
 
 ## 🎬 Demo
 
-<!-- Drag your screen recording here -->
+<img src="demo.gif" alt="Auto-hide demo" width="100%">
 
 ## ⚙️ How it works
 
